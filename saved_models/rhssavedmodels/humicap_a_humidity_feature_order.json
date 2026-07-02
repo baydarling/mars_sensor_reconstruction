@@ -1,0 +1,41 @@
+{
+  "numeric_cols": [
+    "ATS_LOCAL_TEMP1",
+    "ATS_LOCAL_TEMP2",
+    "ATS_LOCAL_TEMP3",
+    "ATS_LOCAL_TEMP4",
+    "ATS_LOCAL_TEMP5",
+    "RDS_LAT_1",
+    "RDS_LAT_2",
+    "RDS_LAT_3",
+    "RDS_LAT_4",
+    "RDS_LAT_5",
+    "RDS_LAT_6",
+    "RDS_LAT_7",
+    "RDS_LAT_8",
+    "RDS_TOP_1",
+    "RDS_TOP_2",
+    "RDS_TOP_3",
+    "RDS_TOP_4",
+    "RDS_TOP_5",
+    "RDS_TOP_6",
+    "RDS_TOP_7",
+    "RDS_TOP_8",
+    "DOWNWARD_LW_IRRADIANCE",
+    "AIR_TEMP",
+    "UPWARD_SW_IRRADIANCE",
+    "UPWARD_LW_IRRADIANCE",
+    "GROUND_TEMP",
+    "ROVER_STILL",
+    "RSM_HEAD_OUTSIDE_TIRS_UPWARD_LOOKING_FOV",
+    "SUN_OUTSIDE_TIRS_FOV",
+    "ROVER_LOW_TILT",
+    "TIRS_GROUND_FOOTPRINT_NOT_IN_SHADOW",
+    "BAROCAP1_PRESSURE",
+    "BAROCAP2_PRESSURE",
+    "BAROCAP3_PRESSURE"
+  ],
+  "categorical_cols": [
+    "PRESSURE_MEASUREMENT_MODE"
+  ]
+}

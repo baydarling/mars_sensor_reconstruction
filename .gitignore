@@ -1,0 +1,17 @@
+# Python önbellekleri ve sanal ortam (venv)
+venv/
+env/
+__pycache__/
+
+# Ham sensör veri setlerini yoksay
+*.csv
+*.dat
+
+# Genel model uzantılarını yoksay (istenmeyen ara kayıtları engeller)
+*.h5
+*.pb
+*.keras
+
+# AMA "saved models final" klasörünü ve içindeki dosyaları KORU (Git'e yükle)
+!saved models final/
+!saved models final/**
